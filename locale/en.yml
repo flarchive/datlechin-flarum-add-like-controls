@@ -1,0 +1,10 @@
+datlechin-add-like-controls:
+
+  # Translations in this namespace are used by the forum user interface.
+  forum:
+
+    # These translations are used in the discussion controls dropdown in the discussion list.
+    discussion_controls:
+      ignore_button: Ignore
+      mark_read_button: Mark read
+      mark_unread_button: Mark unread
